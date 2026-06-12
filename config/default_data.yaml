@@ -1,0 +1,36 @@
+jsonplaceholder: 
+
+  get_usuario: 
+    pagina_valida: 2 
+    nome_esperado: "Ervin Howell"
+    user_esperado: "Antonette"
+    email_esperado: "Shanna@melissa.tv"
+
+  post_usuario:
+    nome: "Samuel"
+    job: "QA"
+
+    nome_esperado: "Samuel"
+    job_esperado: "QA"
+  
+  negativos_usuario:
+    nome_vazio: ""
+
+dummyjson:
+
+  get_produto:
+    id_valido: 1
+
+    title_esperado: "Essence Mascara Lash Princess"
+    category_esperada: "beauty"
+    price_esperado: 9.99
+
+  post_produto:
+    title: "French Seductive Perfume"
+    category: "beauty"
+    price: 19.99
+
+    title_esperado: "French Seductive Perfume"
+    category_esperada: "beauty"
+    price_esperado: 19.99
+
